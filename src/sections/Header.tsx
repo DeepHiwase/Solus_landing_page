@@ -30,7 +30,7 @@ export default function Header() {
           </li>
         </ul>
       </div>
-      <div className="container hidden max-lg:grid grid-cols-[1fr_3fr] px-7 h-[91px] w-full max-w-[1240px] mt-10  items-center justify-between mb-[30px]">
+      <div className="container hidden max-lg:grid grid-cols-[1fr_3fr] px-7 h-[91px] max-sm:h-[70px] w-full max-w-[1240px] mt-10 max-sm:mt-0  items-center justify-between mb-[30px] max-sm:mb-5">
         <div className="font-bold w-[138px] text-[50px] max-md:text-[40px] leading-[91px] tracking-wide text-center">
           Solus
         </div>
