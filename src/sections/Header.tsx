@@ -1,8 +1,8 @@
 export default function Header() {
   return (
     <header>
-      <div className="container max-lg:hidden h-[91px] w-full max-w-[1240px] mt-10 flex items-center justify-between mb-[30px]">
-        <ul className="text-lg w-full flex justify-between items-center tracking-wide">
+      <div className="container mt-10 mb-[30px] flex h-[91px] w-full max-w-[1240px] items-center justify-between max-lg:hidden">
+        <ul className="flex w-full items-center justify-between text-lg tracking-wide">
           <li>
             <a href="#">Home</a>
           </li>
@@ -14,11 +14,11 @@ export default function Header() {
           </li>
         </ul>
 
-        <div className="font-bold w-[138px] text-[50px] leading-[91px] tracking-wide text-center mx-50 translate-x-6">
+        <div className="mx-50 w-[138px] translate-x-6 text-center text-[50px] leading-[91px] font-bold tracking-wide">
           Solus
         </div>
 
-        <ul className="text-lg w-full flex justify-between items-center tracking-wide gap-16">
+        <ul className="flex w-full items-center justify-between gap-16 text-lg tracking-wide">
           <li>
             <a href="#">Therapists</a>
           </li>
@@ -30,11 +30,11 @@ export default function Header() {
           </li>
         </ul>
       </div>
-      <div className="container hidden max-lg:grid grid-cols-[1fr_3fr] px-7 h-[91px] max-sm:h-[70px] w-full max-w-[1240px] mt-10 max-sm:mt-0  items-center justify-between mb-[30px] max-sm:mb-5">
-        <div className="font-bold w-[138px] text-[50px] max-md:text-[40px] leading-[91px] tracking-wide text-center">
+      <div className="container mt-10 mb-[30px] hidden h-[91px] w-full max-w-[1240px] grid-cols-[1fr_3fr] items-center justify-between px-7 max-lg:grid max-sm:mt-0 max-sm:mb-5 max-sm:h-[70px]">
+        <div className="w-[138px] text-center text-[50px] leading-[91px] font-bold tracking-wide max-md:text-[40px]">
           Solus
         </div>
-        <ul className="text-lg max-md:hidden w-full flex justify-between items-center tracking-wide">
+        <ul className="flex w-full items-center justify-between text-lg tracking-wide max-md:hidden">
           <li>
             <a href="#">Home</a>
           </li>
@@ -55,14 +55,14 @@ export default function Header() {
           </li>
         </ul>
 
-        <div className="hidden max-md:flex justify-end">
+        <div className="hidden justify-end max-md:flex">
           <svg
             xmlns="http://www.w3.org/2000/svg"
             fill="none"
             viewBox="0 0 24 24"
             strokeWidth={1.5}
             stroke="currentColor"
-            className="size-8 stroke-2 text-foreground"
+            className="text-foreground size-8 stroke-2"
           >
             <path
               strokeLinecap="round"
