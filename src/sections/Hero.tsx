@@ -1,5 +1,6 @@
 import Illustration1 from "@/assets/Illustration_1.svg";
 import Illustration2 from "@/assets/Illustration_2.svg";
+import Button from "@/components/Button";
 
 export default function Hero() {
   return (
@@ -15,9 +16,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-[45px] max-sm:mt-8 max-sm:translate-x-8">
-            <button className="bg-foreground text-background rounded-full px-[39px] py-[15px] text-xl font-semibold max-sm:px-[25px] max-sm:py-[7px] max-sm:text-xs">
-              Get started
-            </button>
+            <Button label="Get started" />
           </div>
         </div>
 
